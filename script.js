@@ -50,12 +50,12 @@ let typingRunId = 0;
 const FINAL_LETTER_CONTENT = {
   salutation: "Happy New Year, My Favorite Person!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "As we approach the end of the year, I want to take a moment to express my gratitude for all the stories we’ve written together throughout this year. From the little laughs amidst the busyness and the long conversations that made us lose track of time, to the ordinary days that felt so much warmer simply because you were there—thank you for always being present, for listening, and for being a comforting place I can always return to. Because, for me, loving you is one of the most soothing things that has ever happened in my life.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "I know we’ve also been through some difficult days—perhaps there were misunderstandings, or moments when exhaustion suddenly set in. Yet, it is precisely through that process that I’ve learned that sincere love does not mean a relationship free of flaws; rather, it is about choosing to understand one another, to forgive each other, and to keep holding hands. The longer I am with you, the more I realize that my affection for you has grown deeper—in ways that are simple, yet truly real.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "In this new year, I’m not asking for anything grand—I simply hope that we can continue to grow into the best versions of ourselves, keep supporting one another, and find even more reasons to smile together. Wherever our paths may lead, please know that I love you, and I hope we continue walking in the same direction. Happy New Year, my love; may the days ahead always be filled with kindness and love.",
+  signature: "Tari",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
